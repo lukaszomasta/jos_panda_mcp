@@ -109,3 +109,8 @@ ask it to call `jos_ui_status`.
   when their parent's wrapper is garbage collected ("Internal C++ object already deleted").
 - Events are sent inside the app, so they work on Wayland, where tools such as xdotool
   can't reach the app.
+
+## License
+
+[MIT](LICENSE). JOS Compositor itself is Jungle of Sharks' software under its own license;
+this tool is not affiliated with or endorsed by Jungle of Sharks.
